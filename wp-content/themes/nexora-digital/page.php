@@ -1,0 +1,1 @@
+<?php get_header();while(have_posts()):the_post(); ?><main><section class="page-hero"><div class="container"><span class="eyebrow">Nexora Digital</span><h1><?php the_title(); ?></h1></div></section><section class="content-wrap"><div class="container entry-content"><?php the_content(); ?></div></section></main><?php endwhile;get_footer(); ?>

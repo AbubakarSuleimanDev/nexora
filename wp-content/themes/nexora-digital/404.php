@@ -1,0 +1,1 @@
+<?php get_header(); ?><main class="content-wrap"><div class="container entry-content"><span class="eyebrow">404 error</span><h1>We couldn't find that page.</h1><p>The page may have moved or the address may be incorrect.</p><a class="button" href="<?php echo esc_url(home_url('/')); ?>">Back to homepage</a></div></main><?php get_footer(); ?>
