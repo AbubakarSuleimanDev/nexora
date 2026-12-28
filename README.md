@@ -1,50 +1,61 @@
 # Nexora Digital — WordPress Business Website
 
-A clean, responsive WordPress business website built with a custom theme for a fictional digital services brand. The project demonstrates practical WordPress theme development, reusable PHP templates, responsive front-end styling, and integration with WordPress pages, menus, and blog content.
+A modern, responsive business website built with WordPress and a custom PHP theme. This project demonstrates practical WordPress theme development, reusable template architecture, responsive front-end implementation, and content management integration.
 
-> **Project type:** WordPress custom theme  
-> **Project name:** Nexora Digital  
-> **Status:** Completed showcase project  
-> **Platform:** WordPress
+## Project Overview
 
----
+Nexora Digital is a business website concept for a digital services company. It presents company information, services, published articles, and contact information through a clean interface.
 
-## Overview
+The project uses WordPress's native content management capabilities and a lightweight custom theme, avoiding unnecessary dependencies and complex backend functionality.
 
-Nexora Digital is a business website concept for a digital services company. It provides a clear presentation of the brand, its services, company information, and published articles through a simple WordPress-powered content structure.
+## Live Demo
 
-The project was intentionally kept lightweight. It uses WordPress's built-in page and post functionality rather than introducing unnecessary custom database tables or complex dependencies.
+- **Website:** [Add deployed website URL]
+- **GitHub Repository:** [Add repository URL]
+
+## Screenshots
+
+Add actual screenshots to the `screenshots/` directory.
+
+| Homepage | Services |
+|---|---|
+| ![Homepage](screenshots/homepage.png) | ![Services](screenshots/services.png) |
+
+| About | Blog |
+|---|---|
+| ![About](screenshots/about.png) | ![Blog](screenshots/blog.png) |
+
+| Single Article | Contact |
+|---|---|
+| ![Article](screenshots/single-post.png) | ![Contact](screenshots/contact.png) |
 
 ## Key Features
 
-- **Business homepage** with a clear introduction and calls to action.
-- **About page** for company information and positioning.
-- **Services page** presenting the business's service offering.
-- **Blog listing** powered by standard WordPress posts.
-- **Single article pages** using WordPress post content.
-- **Contact page** displaying contact information and a contact prompt.
-- **Responsive layout** designed for desktop, tablet, and mobile screens.
-- **Primary navigation** integrated with WordPress menu functionality.
-- **WordPress page setup assistance:** on theme activation, the theme can create the core site pages when they do not already exist and configure the homepage/blog page where appropriate.
-- **Custom 404 page** for unavailable URLs.
-- **Lightweight front end** with no required page-builder dependency.
-
-**Contact page note:** The current showcase version is a contact-information page. It does not include a working form submission or email-delivery backend.
+- Responsive business website layout.
+- Custom WordPress theme.
+- Business homepage with clear navigation and calls to action.
+- About and Services pages.
+- WordPress-powered blog and article pages.
+- Contact information page.
+- Responsive navigation interaction.
+- Custom 404 error page.
+- WordPress menu integration.
+- Initial site-page setup where required.
+- Reusable PHP template structure.
+- No mandatory page-builder dependency.
 
 ## Technology Stack
 
-| Technology | Purpose |
+| Technology | Implementation |
 |---|---|
 | WordPress | Content management system |
-| PHP | Theme logic and WordPress template integration |
+| PHP | Theme logic and WordPress integration |
 | HTML5 | Page structure |
 | CSS3 | Styling and responsive layouts |
 | JavaScript | Navigation interaction |
-| MySQL/MariaDB | WordPress database |
+| MySQL | WordPress database |
 
-## Theme Structure
-
-The custom theme is organised using standard WordPress theme files:
+## Theme Architecture
 
 ```text
 nexora-digital/
@@ -63,74 +74,72 @@ nexora-digital/
 └── README.md
 ```
 
-### Main theme files
+### Core Components
 
-- `functions.php` — registers theme features, styles and scripts, and handles the initial site-page/menu setup.
-- `front-page.php` — renders the business homepage.
-- `page.php` — displays standard WordPress pages.
-- `single.php` — displays individual blog posts.
-- `index.php` — provides the general fallback template.
-- `404.php` — displays the not-found page.
-- `header.php` and `footer.php` — provide the shared site layout and navigation.
-- `assets/js/navigation.js` — supports the responsive navigation interaction.
-- `style.css` — contains the theme metadata and front-end styles.
-
-## Pages and Content
-
-The theme is designed around the following pages:
-
-| Page | Purpose |
+| File | Responsibility |
 |---|---|
-| Home | Introduces Nexora Digital and directs visitors to key sections |
-| About | Presents the company and its approach |
-| Services | Outlines the services offered |
-| Blog | Displays published WordPress posts |
-| Contact | Provides contact information and a contact prompt |
+| `functions.php` | Theme configuration, asset registration and initial site setup |
+| `front-page.php` | Homepage presentation |
+| `header.php` | Site header and primary navigation |
+| `footer.php` | Shared footer layout |
+| `page.php` | Standard WordPress page template |
+| `single.php` | Individual blog post template |
+| `index.php` | General fallback template |
+| `404.php` | Custom not-found page |
+| `style.css` | Theme metadata and visual styling |
+| `assets/js/navigation.js` | Responsive navigation behaviour |
 
-The blog uses standard WordPress posts. Add, edit, categorise, and publish articles from the WordPress dashboard.
+## WordPress Implementation
 
-## Installation
+- Standard WordPress pages provide business information.
+- WordPress posts power the blog.
+- WordPress menus manage primary navigation.
+- Theme templates control the presentation of pages and articles.
+- Theme activation assists with creating initial site pages where they do not already exist.
+
+This keeps the implementation maintainable and allows administrators to manage content through the WordPress dashboard.
+
+## Installation and Setup
 
 ### Requirements
 
-- A working WordPress installation
+- WordPress
 - PHP version supported by the installed WordPress release
 - MySQL or MariaDB
 - Apache or another supported web server
 
-### Install the theme locally
+### Installation
 
-1. Download and extract the theme ZIP.
-2. Copy the `nexora-digital` folder into:
-
-   ```text
-   wp-content/themes/
-   ```
-
+1. Download or clone this repository.
+2. Copy the `nexora-digital` folder into `wp-content/themes/`.
 3. Sign in to the WordPress administration area.
 4. Navigate to **Appearance → Themes**.
 5. Activate **Nexora Digital**.
-6. Review the generated pages under **Pages → All Pages**.
-7. Check **Settings → Reading** and confirm the homepage and posts page.
-8. Check **Appearance → Menus** and confirm the primary navigation is assigned.
-9. Open **Settings → Permalinks** and click **Save Changes** to refresh rewrite rules.
-10. Add your own page copy, blog posts, images, and contact details.
+6. Review the pages created by the theme.
+7. Check **Settings → Reading** to confirm the homepage and blog settings.
+8. Check **Appearance → Menus** to confirm the primary navigation assignment.
+9. Navigate to **Settings → Permalinks** and save the settings.
+10. Replace sample content with your own business information and images.
 
-### Local development example
+### Local Development
 
-If WordPress is installed in the XAMPP `htdocs` directory as `nexora`, the local site may be available at:
+For a typical XAMPP installation:
+
+```text
+C:\xampp\htdocs\nexora\
+```
+
+The local website may be available at:
 
 ```text
 http://localhost/nexora/
 ```
 
-The exact URL depends on the local folder and virtual-host configuration.
+### Database Configuration
 
-## WordPress Database Configuration
+The theme uses the database configured by WordPress. It does not require a separate database or custom SQL import.
 
-The theme does not require a separate database or custom SQL import. It uses the database configured by the WordPress installation.
-
-For a typical local XAMPP setup, the WordPress `wp-config.php` database settings may look like this:
+Example local XAMPP configuration:
 
 ```php
 define( 'DB_NAME', 'nexora_db' );
@@ -141,94 +150,55 @@ define( 'DB_HOST', 'localhost' );
 $table_prefix = 'wp_';
 ```
 
-Use the actual database username and password configured on your machine. Do not upload database credentials to a public repository.
+Use the actual credentials configured on your server. Never publish database passwords or private configuration files in a public repository.
 
 ## Customisation
 
-You can adapt the site to another business by:
+1. Update the site title and tagline in WordPress settings.
+2. Edit the Home, About, Services, and Contact pages.
+3. Update the primary navigation menu.
+4. Replace sample images and content.
+5. Publish articles through the WordPress dashboard.
+6. Adjust theme styles to match the organisation's branding.
 
-1. Updating the site title and tagline in **Settings → General**.
-2. Editing the Home, About, Services, and Contact page content.
-3. Updating the primary menu in **Appearance → Menus**.
-4. Replacing sample content and images with approved brand assets.
-5. Publishing relevant articles through **Posts → Add New**.
-6. Reviewing the site at desktop, tablet, and mobile widths after making changes.
+## Testing and Quality Assurance
 
-## Testing Checklist
+Verify the following before deployment:
 
-Before presenting or deploying the project, verify the following:
-
-- [ ] Homepage loads correctly.
-- [ ] About, Services, Blog, and Contact links open the correct pages.
-- [ ] Primary navigation works on desktop and mobile.
-- [ ] Blog listing displays published posts.
-- [ ] Individual blog posts open correctly.
-- [ ] Featured images and article content display as expected.
-- [ ] The 404 page appears for an invalid URL.
-- [ ] Layout remains readable at mobile and tablet widths.
-- [ ] No placeholder copy, broken images, or unfinished links remain.
-- [ ] WordPress permalinks are saved after deployment.
-
-## Screenshots
-
-Add screenshots of the completed website to a `screenshots/` directory in this repository, then replace the example paths below with the actual image filenames.
-
-```text
-screenshots/
-├── homepage.png
-├── about.png
-├── services.png
-├── blog.png
-├── single-post.png
-└── contact.png
-```
-
-Suggested README embeds:
-
-```md
-![Nexora Digital homepage](screenshots/homepage.png)
-![Services page](screenshots/services.png)
-![Blog page](screenshots/blog.png)
-```
-
-## Deployment
-
-The theme can be deployed to any hosting environment that supports WordPress.
-
-For a standard WordPress deployment:
-
-1. Set up the hosting account, domain, database, and WordPress installation.
-2. Upload the theme folder to `wp-content/themes/` using the hosting file manager or FTP.
-3. Activate the theme from **Appearance → Themes**.
-4. Check the homepage, posts page, and primary menu settings.
-5. Save **Settings → Permalinks**.
-6. Replace local/sample content and verify all links and images.
-7. Test the website on desktop and mobile.
-
-For GitHub, publish the **custom theme source code and this README**. A complete WordPress installation, `wp-admin`, `wp-includes`, database exports, uploads containing private data, and configuration files with credentials should not be committed to the theme repository.
+- Homepage renders correctly.
+- Navigation and internal page links work.
+- Blog listing and individual article pages open correctly.
+- Featured images display as expected.
+- Responsive navigation works.
+- Desktop, tablet, and mobile layouts remain usable.
+- The custom 404 page appears for invalid URLs.
+- WordPress permalink settings are saved.
 
 ## Project Scope and Limitations
 
-This showcase focuses on a lightweight business website and WordPress theme implementation.
+This project focuses on a lightweight business website and custom WordPress theme.
 
 The current version does not include:
 
-- A custom contact-form submission system
-- Online payments or e-commerce
-- User registration or membership features
-- Custom database tables
-- A page-builder dependency
+- Online payments or e-commerce.
+- User membership functionality.
+- A custom contact-form submission backend.
+- Custom database tables.
+- A mandatory page-builder dependency.
 
-These features can be added in a future version if the project requirements call for them.
+These capabilities can be introduced in a future version if required.
 
-## What This Project Demonstrates
+## Engineering Highlights
 
-- Building a custom WordPress theme using PHP templates.
-- Working with WordPress pages, posts, menus, and theme settings.
-- Separating shared layout components into reusable theme files.
-- Implementing responsive navigation and front-end styling.
-- Structuring a maintainable theme repository.
-- Preparing a WordPress project for local testing and hosting deployment.
+This project demonstrates practical experience in:
+
+- Developing custom WordPress themes using PHP.
+- Working with the WordPress template hierarchy.
+- Integrating native WordPress pages, posts, and menus.
+- Organising reusable theme components.
+- Implementing responsive front-end interfaces.
+- Managing theme assets and JavaScript functionality.
+- Preparing a WordPress project for deployment and maintenance.
 
 ## Author
 
@@ -236,8 +206,7 @@ These features can be added in a future version if the project requirements call
 Full-Stack Software Developer  
 Abuja, Nigeria
 
-- GitHub: https://github.com/Danshehuisah/
+- GitHub: [AbubakarSuleimanDev](https://github.com/AbubakarSuleimanDev)
+- Project Repository: [Nexora](https://github.com/AbubakarSuleimanDev/nexora)
 
----
-
-*This project is a portfolio demonstration. Replace all sample business content, contact information, and imagery with authorised details before using the theme for a real organisation.*
+**Nexora Digital** — A WordPress business website showcase project.
