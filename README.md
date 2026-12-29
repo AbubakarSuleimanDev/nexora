@@ -10,8 +10,8 @@ The project uses WordPress's native content management capabilities and a lightw
 
 ## Live Demo
 
-- **Website:** [Add deployed website URL]
-- **GitHub Repository:** [Add repository URL]
+- **Website:** [Nexora Website](https://nexora-digital-wordpress.freepage.cc/)
+- **GitHub Repository:** [Project Repo](https://github.com/AbubakarSuleimanDev/nexora)
 
 ## Key Features
 
@@ -105,19 +105,6 @@ This keeps the implementation maintainable and allows administrators to manage c
 9. Navigate to **Settings → Permalinks** and save the settings.
 10. Replace sample content with your own business information and images.
 
-### Local Development
-
-For a typical XAMPP installation:
-
-```text
-C:\xampp\htdocs\nexora\
-```
-
-The local website may be available at:
-
-```text
-http://localhost/nexora/
-```
 
 ### Database Configuration
 
@@ -190,7 +177,11 @@ This project demonstrates practical experience in:
 Full-Stack Software Developer  
 Abuja, Nigeria
 
-- GitHub: [github.com/AbubakarSuleimanDev](https://github.com/AbubakarSuleimanDev/)
+- GitHub: [github.com/AbubakarSuleimanDev](https://github.com/AbubakarSuleimanDev/nexora)
+
+- Portfolio: [Abubakar Suleiman Portfolio](https://abubakarsuleimandev-portfolio.vercel.app)
+
+- Nexora is live at: [Nexora Website](https://nexora-digital-wordpress.freepage.cc/)
 
 ---
 
