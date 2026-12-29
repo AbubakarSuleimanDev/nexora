@@ -15,8 +15,6 @@ The project uses WordPress's native content management capabilities and a lightw
 
 ## Screenshots
 
-Add actual screenshots to the `screenshots/` directory.
-
 | Homepage | Services |
 |---|---|
 | ![Homepage](screenshots/homepage.png) | ![Services](screenshots/services.png) |
@@ -206,7 +204,7 @@ This project demonstrates practical experience in:
 Full-Stack Software Developer  
 Abuja, Nigeria
 
-- GitHub: [github.com/Danshehuisah](https://github.com/Danshehuisah/)
+- GitHub: [github.com/AbubakarSuleimanDev](https://github.com/AbubakarSuleimanDev/)
 
 ---
 
