@@ -13,20 +13,6 @@ The project uses WordPress's native content management capabilities and a lightw
 - **Website:** [Add deployed website URL]
 - **GitHub Repository:** [Add repository URL]
 
-## Screenshots
-
-| Homepage | Services |
-|---|---|
-| ![Homepage](screenshots/homepage.png) | ![Services](screenshots/services.png) |
-
-| About | Blog |
-|---|---|
-| ![About](screenshots/about.png) | ![Blog](screenshots/blog.png) |
-
-| Single Article | Contact |
-|---|---|
-| ![Article](screenshots/single-post.png) | ![Contact](screenshots/contact.png) |
-
 ## Key Features
 
 - Responsive business website layout.
