@@ -206,7 +206,8 @@ This project demonstrates practical experience in:
 Full-Stack Software Developer  
 Abuja, Nigeria
 
-- GitHub: [AbubakarSuleimanDev](https://github.com/AbubakarSuleimanDev)
-- Project Repository: [Nexora](https://github.com/AbubakarSuleimanDev/nexora)
+- GitHub: [github.com/Danshehuisah](https://github.com/Danshehuisah/)
+
+---
 
 **Nexora Digital** — A WordPress business website showcase project.
